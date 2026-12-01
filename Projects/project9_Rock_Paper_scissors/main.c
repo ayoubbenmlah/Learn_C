@@ -60,6 +60,7 @@ int main(){
 
         scanf(" %c",&continue_state);
     }while(continue_state=='y' || continue_state=='Y');
+    return 0;
 }
 
 bool win_state(int user_choice,int computer_choice){
