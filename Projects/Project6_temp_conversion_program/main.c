@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
+
 int main(){
     printf("--------Temp conversion program--------\n");
     printf("C.Fahrenheit to celceius\n");
