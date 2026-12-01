@@ -16,7 +16,7 @@ int main(){
     // you can experiment with the booleans presented and plug the variables in the if statments and modify to your hearts content.
 
     if(isOnline){
-
+	
         printf("You are online ");
     }
     else{

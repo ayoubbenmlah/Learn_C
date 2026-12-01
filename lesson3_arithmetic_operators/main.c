@@ -27,6 +27,7 @@ int main(){
     a=15;
     b=5;
     float result=a/b;
+    
     printf("%.2f\n",result);   
     
     return 0;

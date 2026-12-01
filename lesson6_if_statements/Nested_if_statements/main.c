@@ -19,5 +19,5 @@ int main(){
         }
         
     }
-    printf("Your new price is %.2f\n%",discounted_price);
+    printf("Your new price is %.2f\n",discounted_price);
 }
