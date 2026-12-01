@@ -7,23 +7,23 @@ int main(){
     printf("Choose Num1: ");
     scanf("%lf",&num1);
     
-    printf("Choose Operator(-*/+): ");
+    printf("Choose Operator(-,*,/,+): ");
     scanf(" %c",&operator);
     printf("Choose Num2: ");
     scanf("%lf",&num2);
-    
+    printf("Yippiiie!\n"); 
     switch (operator){
         case '+':
-            printf("%.2lf",num1+num2);
+            printf("%.2lf\n",num1+num2);
             break;
         case '-':
-            printf("%.2lf",num1-num2);
+            printf("%.2lf\n",num1-num2);
             break;
         case '/':
-            printf("%.2lf",num1/num2);
+            printf("%.2lf\n",num1/num2);
             break;
         case '*':
-            printf("%.2lf",num1*num2);
+            printf("%.2lf\n",num1*num2);
             break;
     }
     return 0;
