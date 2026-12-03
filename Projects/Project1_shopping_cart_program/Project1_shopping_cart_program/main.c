@@ -13,7 +13,6 @@ int main(){
     printf("what is the price of the item: ");
     scanf("%f",&price);
     printf("how many of this item will you purchase: ");
-
     scanf("%d",&quantity);
     total=quantity*price;
     printf("Your total is: $%.2f",total);

@@ -9,7 +9,6 @@ float Withdraw_Money(float balance_buffer,float balance){
 }
 int main(){
     
-    
     int User_Choice=0;
     float Balance=00.00;
     float Balance_Buffer=00.00;

@@ -18,5 +18,6 @@ int main(){
     scanf("%d",&times_Compounded);
     total=principal*pow(1+(rate/times_Compounded),years);
     printf("After %d years, the total will be: $%.2lf\n",years,total);
+    
     return 0;
 }

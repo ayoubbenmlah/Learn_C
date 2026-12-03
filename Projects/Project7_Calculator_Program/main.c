@@ -6,7 +6,6 @@ int main(){
     char operator='\0';
     printf("Choose Num1: ");
     scanf("%lf",&num1);
-    
     printf("Choose Operator(-,*,/,+): ");
     scanf(" %c",&operator);
     printf("Choose Num2: ");

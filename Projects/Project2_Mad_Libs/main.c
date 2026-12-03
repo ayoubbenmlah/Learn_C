@@ -6,6 +6,7 @@ int main(){
     char Adjective1[20]="";
     char Verb[20]="";
     char Adjective2[20]="";
+    
 
     printf("Give me An Adjective(description): ");
     fgets(Adjective,sizeof(Adjective),stdin);

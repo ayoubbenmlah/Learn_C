@@ -31,4 +31,5 @@ int main(){
         printf("Never heard of the day :(");
         break;
     }
+    return 0;
 }
