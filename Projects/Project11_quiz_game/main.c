@@ -9,7 +9,9 @@ int main(){
     int size=sizeof(planets)/sizeof(planets[0]);
     char user_choice='\0';
     char Playing_state='\0';
+
     //i know it's lacking question but same logic add questions to the array and add answers then add an extra if statment :) 
+    
     printf("--Quizz game--\n");
         srand(time(NULL));   
         int random_selector=(rand()%3);
