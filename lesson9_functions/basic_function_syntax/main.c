@@ -18,5 +18,7 @@ int main(){
     printf("give me your age: ");
     scanf("%d",&age);
     happy_birthday_function(name,age);
+    
     return 0 ;
+
 }

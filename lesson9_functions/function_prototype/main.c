@@ -23,4 +23,5 @@ void hello(char name[],int age){
 }
 bool age_check(int age){
 	return age>=16;
+
 }
