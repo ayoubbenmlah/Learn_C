@@ -27,5 +27,6 @@ int main(){
     }else{
         printf("it is cloudy outside\n");
     }
+    
     return 0;
 }
