@@ -10,7 +10,6 @@ int main(){
         if(is_student && is_senior ){
             discounted_price=price*(1-30.00/100);
         }
-
     }else{
         discounted_price=price*(1-20.00/100);
         if (is_student && is_senior)

@@ -18,5 +18,6 @@ int main(){
     else{
         printf("You are a child");
     }
+    
     return 0;
 }
