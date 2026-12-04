@@ -7,7 +7,7 @@ int main(){
         for (int j=0;j<3;j++){
             printf("%c ",numpad[i][j]);
         }
-        printf("\n");
-    }
+    
+  }
     return 0;
 }
