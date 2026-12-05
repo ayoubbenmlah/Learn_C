@@ -4,8 +4,7 @@ int main(){
     int dayoftheweek=0;
     printf("Enter day of the week: ");
     scanf("%d",&dayoftheweek);
-    switch (dayoftheweek)
-    {
+    switch (dayoftheweek){
     case 1:
         printf("It's Monday\n");
         break;
