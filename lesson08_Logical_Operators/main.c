@@ -18,8 +18,7 @@ int main(){
     }else{
 
         printf("the temperature is good\n");
-    }    
-
+    } 
    */
     bool issunny=true;
     if(!issunny){
