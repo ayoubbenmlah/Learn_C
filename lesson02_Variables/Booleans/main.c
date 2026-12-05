@@ -14,7 +14,6 @@ int main(){
     printf("%d\n",isOnline);
     //now this is not part of the lessong as if statements are a later subject tho it is a fun way you can make use of booleans.
     // you can experiment with the booleans presented and plug the variables in the if statments and modify to your hearts content.
-
     if(isOnline){
 	
         printf("You are online ");

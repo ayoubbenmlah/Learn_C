@@ -19,7 +19,6 @@ int main(){
     %c is for character don't forget within ' '
     %s is for strings with more thant one character don't forget within " "
     */
-
     //another trick you can do is that you can manipulate the space before and after the result
     int num1=1;
     int num2=10;

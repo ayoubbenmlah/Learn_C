@@ -10,6 +10,5 @@ int main(){
     printf("You are %d days old\n",age);
     printf("This year is %d\n",year);
     printf("You have orderd %d x items \n",quantity);
-
     return 0;
 }
