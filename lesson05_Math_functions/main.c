@@ -21,4 +21,5 @@ int main(){
     printf("%d\n",x);
     printf("%.2f\n",y);   
     return 0;
+    
 }
