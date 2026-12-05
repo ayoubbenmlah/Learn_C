@@ -9,6 +9,5 @@ int main(){
     }else{
         printf("you are not a student");
     }
- 
     return 0;
 }

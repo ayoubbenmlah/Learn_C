@@ -16,7 +16,6 @@ int main(){
         {
             discounted_price=price*(1-30.00/100);
         }
-        
     }
     printf("Your new price is %.2f\n",discounted_price);
 }

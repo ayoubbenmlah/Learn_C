@@ -12,6 +12,5 @@ int main(){
         printf("hello: %s",name);
 
     }
-    
     return 0;
 }   
