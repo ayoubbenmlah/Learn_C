@@ -3,7 +3,7 @@
 
 int main(){
     int initial_number=0;
-    printf("Enter number: ");
+    printf("Enter size number: ");
     scanf("%d",&initial_number);
     float *price=malloc(initial_number*sizeof(float));
     for (int i=0;i<initial_number;i++){
@@ -12,7 +12,7 @@ int main(){
     }
 
     int second_number=0;
-    printf("Enter second number: ");
+    printf("Enter new size number: ");
     scanf("%d",&second_number);
     float *temp=realloc(price,second_number*sizeof(float));
     if(temp==NULL){
@@ -21,7 +21,8 @@ int main(){
     }else{
         price=temp;
         temp=NULL;
-        for(int i=second_number;i<second_number;i++){
+
+        for(int i=initial_number;i<second_number;i++){
             printf("Enter number: ");
             scanf("%f",&price[i]);
         }
