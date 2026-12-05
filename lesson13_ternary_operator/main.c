@@ -7,7 +7,7 @@ int main(){
 
     int age=18;
     printf("%s",(age>=18) ? "You're an Adult\n":"You're a Minor\n");
-    int hours=14;
+    int hours=11;
     int min=30;
 
     printf("%d:%d %s",hours,min,(hours<12)? "AM\n":"PM\n");
