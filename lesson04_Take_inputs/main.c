@@ -25,5 +25,4 @@ int main(){
     printf("grade: %c\n",grade);
     printf("name: %s\n",name);
     return 0;
-
 }
