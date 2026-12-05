@@ -14,7 +14,6 @@ int main(){
     res2=a-b;
     res3=a*b;
     
-
     printf("%d\n",res1);
     printf("%d\n",res2);
     printf("%d\n",res3);
