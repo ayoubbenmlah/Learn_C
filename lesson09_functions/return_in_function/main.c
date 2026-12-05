@@ -14,6 +14,5 @@ int main(){
     printf("\n%.2lf",y);
 
     printf("\n%.2lf",z);
-    return 0;
-    
+    return 0;   
 }

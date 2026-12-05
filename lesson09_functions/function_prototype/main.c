@@ -17,6 +17,7 @@ int main(){
 	}
 	return 0;
 }
+
 void hello(char name[],int age){
 	printf("hello %s\n",name);
 	printf("you are %d years old\n",age);
