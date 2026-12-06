@@ -21,14 +21,14 @@ int main(){
     }else{
         price=temp;
         temp=NULL;
-
+        
         for(int i=initial_number;i<second_number;i++){
             printf("Enter number: ");
             scanf("%f",&price[i]);
         }
         
         for (int i=0;i<second_number;i++){
-            printf("Number#%d: %.2f\n",i,price[i]);
+            printf("Number#%d: %.2f ",i+1,price[i]);
 
         }
     }
